@@ -11,11 +11,11 @@
 
 
 ####Now the member is considered down because the new lighthouse joining is being reincarnated.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/cgstevens/Akka.Cluster.Monitor/master/pics/NewLighthouseInstanceRejoined.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/cgstevens/Akka.Cluster.Monitor/master/pics/LighthouseInstanceReincarnated.png)
 
 ####Now lighthouse is considered to be removed.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/cgstevens/Akka.Cluster.Monitor/master/pics/MemberRemovedFromUnreachable.png)	
 
 
 ####Now lighthouse is joining and backup.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/cgstevens/Akka.Cluster.Monitor/master/pics/MemberRemovedFromUnreachable.png)	
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://raw.githubusercontent.com/cgstevens/Akka.Cluster.Monitor/master/pics/NewLighthouseInstanceRejoined.png)	
