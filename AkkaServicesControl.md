@@ -8,3 +8,8 @@ You must install the services and I have provided the install and uninstall batc
 
 I screen recorded a demo for you to see in action.  
 [ControlAkkaServices.mp4](https://github.com/cgstevens/Akka.Cluster.Monitor/blob/master/Help/ControlAkkaServices.mp4)
+
+
+
+Your website must have Administrator privs or you can follow the example to give non admins rights to stop and start services.  
+http://stackoverflow.com/questions/4436558/start-stop-a-windows-service-from-a-non-administrator-user-account
