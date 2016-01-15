@@ -1,4 +1,4 @@
-[Example in action! ControlAkkaServices.mp4](https://github.com/cgstevens/Akka.Cluster.Monitor/blob/master/Help/ControlAkkaServices.mp4)
+[Example in action! ControlAkkaServices.mp4](https://github.com/cgstevens/Akka.Cluster.Monitor/raw/master/Help/ControlAkkaServices.mp4)
 
 
 I have create a new webpage and you can access it by navigating to http://localhost:8088/#/akka/servicestatus.  
